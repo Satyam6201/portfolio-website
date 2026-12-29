@@ -68,7 +68,7 @@ const socials = [
 
 const stats = [
   { icon: <FaCode />, value: "15+", label: "Production Apps" },
-  { icon: <FaStar />, value: "1000+", label: "DSA in Java" },
+  { icon: <FaStar />, value: "1100+", label: "DSA in Java" },
   { icon: <FaRocket />, value: "Full Stack", label: "Link API Tech" },
   { icon: <FaHeart />, value: "400+", label: "Mentored" },
 ];

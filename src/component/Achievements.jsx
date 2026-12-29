@@ -45,13 +45,13 @@ const ACHIEVEMENTS_DATA = [
   },
   {
     id: "dsa-milestone",
-    title: "1000+ DSA Solutions",
+    title: "1100+ DSA Solutions",
     subtitle: "LeetCode Java Mastery",
     category: "Projects & Tech",
-    metric: "1000+ Solved",
+    metric: "1100+ Solved",
     icon: SiLeetcode,
     description:
-      "Solved 1000+ algorithmic problems spanning graphs, dynamic programming, binary trees, and sliding window techniques.",
+      "Solved 1100+ algorithmic problems spanning graphs, dynamic programming, binary trees, and sliding window techniques.",
     tags: ["Java", "LeetCode", "Data Structures", "Algorithms"],
     color: "linear-gradient(135deg, #f89820 0%, #d97706 100%)",
     shadow: "rgba(248, 152, 32, 0.35)"
@@ -151,7 +151,7 @@ function Achievements() {
           </div>
           <div className="ach-stat-divider" />
           <div className="ach-stat-item">
-            <span className="ach-stat-num">1000+</span>
+            <span className="ach-stat-num">1100+</span>
             <span className="ach-stat-lbl">DSA Problems Solved</span>
           </div>
           <div className="ach-stat-divider" />

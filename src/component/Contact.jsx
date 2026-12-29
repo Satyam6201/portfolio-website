@@ -18,7 +18,7 @@ const STATUS = {
 const socials = [
   { icon: <FaGithub />, label: "GitHub", sub: "15+ Systems", url: "https://github.com/Satyam6201", color: "#333" },
   { icon: <FaLinkedin />, label: "LinkedIn", sub: "Let's Connect", url: "https://www.linkedin.com/in/satyam-kumar-mishra-dev", color: "#0e76a8" },
-  { icon: <SiLeetcode />, label: "LeetCode", sub: "1000+ Solved", url: "https://leetcode.com/u/SatyamMIshra62", color: "#f89f1b" },
+  { icon: <SiLeetcode />, label: "LeetCode", sub: "1100+ Solved", url: "https://leetcode.com/u/SatyamMIshra62", color: "#f89f1b" },
   { icon: <FaWhatsapp />, label: "WhatsApp", sub: "Direct Chat", url: "https://wa.me/916201902313?text=Hi%20Satyam!%20I%20visited%20your%20portfolio.", color: "#25d366" },
   { icon: <FaMapMarkerAlt />, label: "Delhi, India", sub: "Open to Remote", url: "https://www.google.com/maps/place/Delhi", color: "#ef4444" },
 ];

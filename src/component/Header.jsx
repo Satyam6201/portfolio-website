@@ -29,7 +29,7 @@ const navItems = [
   { path: "/projects", hash: "#projects", label: "Projects", icon: <FaProjectDiagram /> },
   { path: "/techstack", hash: "#techstack", label: "Skills", icon: <FaCode /> },
   { path: "/experience", hash: "#experience", label: "Experience", icon: <FaBriefcase /> },
-  { path: "/dsa", hash: "#dsa-matrix", label: "DSA 1000+", icon: <SiLeetcode /> },
+  { path: "/dsa", hash: "#dsa-matrix", label: "DSA 1100+", icon: <SiLeetcode /> },
   { path: "/playground", hash: "#playground", label: "Playground", icon: <FaTerminal /> },
   { path: "/education", hash: "#education", label: "Education", icon: <FaGraduationCap /> },
   { path: "/certifications", hash: "#certifications", label: "Certifications", icon: <FaCertificate /> },

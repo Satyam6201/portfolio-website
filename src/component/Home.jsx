@@ -23,7 +23,7 @@ import { SiNextdotjs, SiReact, SiNodedotjs, SiMongodb, SiLeetcode } from "react-
 import "../styles/home.css";
 
 const stats = [
-  { icon: <SiLeetcode />, value: "1000+", label: "DSA Solutions in Java", sub: "LeetCode (Graphs, DP, Trees)" },
+  { icon: <SiLeetcode />, value: "1100+", label: "DSA Solutions in Java", sub: "LeetCode (Graphs, DP, Trees)" },
   { icon: <FaRocket />, value: "15+", label: "Production & SaaS Systems", sub: "RAG AI & Full-Stack" },
   { icon: <FaAward />, value: "Rank #1", label: "University College Topper", sub: "CGPA: 8.17 / 10.0" },
   { icon: <FaBriefcase />, value: "Full Stack", label: "Developer", sub: "Link API Tech Pvt Ltd" },
@@ -102,7 +102,7 @@ function Home() {
               words={[
                 "Full-Stack MERN & Next.js Engineer",
                 "Generative AI & RAG Systems Builder",
-                "1000+ DSA Solutions Solved in Java",
+                "1100+ DSA Solutions Solved in Java",
                 "Zero-Trust API & Scalable Architecture",
               ]}
               loop={true}

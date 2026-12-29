@@ -40,7 +40,7 @@ const COMMAND_ACTIONS = [
       { id: "nav-projects", label: "Featured Projects (15+)", icon: <FaProjectDiagram />, action: "hash:#projects" },
       { id: "nav-tech", label: "Technical Skills & Architecture", icon: <FaCode />, action: "hash:#techstack" },
       { id: "nav-exp", label: "Professional Experience", icon: <FaBriefcase />, action: "hash:#experience" },
-      { id: "nav-dsa", label: "LeetCode 1000+ DSA Matrix", icon: <SiLeetcode />, action: "hash:#dsa-matrix" },
+      { id: "nav-dsa", label: "LeetCode 1100+ DSA Matrix", icon: <SiLeetcode />, action: "hash:#dsa-matrix" },
       { id: "nav-playground", label: "Interactive System Playground", icon: <FaTerminal />, action: "hash:#playground" },
       { id: "nav-edu", label: "Education (Rank #1, 8.17 CGPA)", icon: <FaGraduationCap />, action: "hash:#education" },
       { id: "nav-cert", label: "Certifications & Credentials", icon: <FaCertificate />, action: "hash:#certifications" },

@@ -39,7 +39,7 @@ const RAG_CHUNKS = [
   },
   {
     id: 4,
-    title: "Competitive Programming in Java (1000+ DSA)",
+    title: "Competitive Programming in Java (1100+ DSA)",
     content: "Mastered algorithmic graph traversals (Dijkstra, DSU), dynamic programming state transitions, and memory-conscious data structures on LeetCode.",
     keywords: ["java", "dsa", "leetcode", "graphs", "dp", "trees", "algorithms", "problem"]
   }
@@ -194,7 +194,7 @@ export default function EngineeringPlayground() {
                   value={ragQuery}
                   onChange={(e) => setRagQuery(e.target.value)}
                   onKeyDown={(e) => e.key === "Enter" && handleSimulateRag(ragQuery)}
-                  placeholder="Enter a technical prompt (e.g., 'RAG with FAISS', 'JWT security', '1000 DSA Java')..."
+                  placeholder="Enter a technical prompt (e.g., 'RAG with FAISS', 'JWT security', '1100 DSA Java')..."
                 />
               </div>
               <button
@@ -215,7 +215,7 @@ export default function EngineeringPlayground() {
                 JWT & Auth Security
               </button>
               <button onClick={() => { setRagQuery("Java LeetCode Graph and DP"); handleSimulateRag("Java LeetCode Graph and DP"); }}>
-                Java 1000+ DSA
+                Java 1100+ DSA
               </button>
             </div>
 

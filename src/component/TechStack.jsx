@@ -129,7 +129,7 @@ const techCategories = [
     title: "Programming & CS Fundamentals",
     categoryKey: "cs",
     items: [
-      { name: "Java (1000+ DSA)", icon: FaJava, color: "#f89820", desc: "1000+ LeetCode problems & algorithm design" },
+      { name: "Java (1100+ DSA)", icon: FaJava, color: "#f89820", desc: "1100+ LeetCode problems & algorithm design" },
       { name: "Data Structures", icon: FaDatabase, color: "#3b82f6", desc: "Arrays, Trees, Graphs, Hash Maps, DP" },
       { name: "OOP Principles", icon: FaCogs, color: "#10b981", desc: "Encapsulation, Inheritance, Polymorphism" },
     ],
